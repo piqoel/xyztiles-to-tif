@@ -1,0 +1,14 @@
+# VS Code
+.vscode/
+
+# Folders
+DSM_Sebagian Pantura Jawa Barat/
+Docs/
+QGIS Pantura/
+dsm_hasil/
+dsm_olah/
+hasil_dsm_compare/
+
+# Files
+dsm_hasil.zip
+xyz_to_tif_automation_script.py
